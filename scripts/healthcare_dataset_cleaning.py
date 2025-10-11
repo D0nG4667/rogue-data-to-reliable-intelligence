@@ -24,20 +24,16 @@ warnings.filterwarnings("ignore")
 
 print("🛬 Imported all packages.", "Warnings hidden. 👻")
 
-typing_extensions.
-
-import sys
-print(sys.version)
-
 # Download Dataset
 URL = "https://drive.google.com/file/d/14fb1ZMgpaqp-y0tt432azNw8b_anv9Lq/view?usp=sharing"
 
 file_id = "14fb1ZMgpaqp-y0tt432azNw8b_anv9Lq"
-dest_path = "dataset/data.zip"
+folder_path = Path("../dataset")
+dest_path = folder_path / "dataset.zip"
 download_file_from_google_drive(file_id, dest_path, unzip=True, showsize=True)
 
 # List files in dataset folder
-for file in os.listdir("dataset"):
+for file in os.listdir(folder_path):
     print(file)
 
 """## TASK 1
