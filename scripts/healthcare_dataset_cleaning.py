@@ -40,7 +40,7 @@ for file in os.listdir(folder_path):
 ### Cleaning and processing the `dirty_healthcare_dataset`.
 """
 
-df_healthcare = pd.read_csv("dataset/dirty_healthcare_dataset.csv", encoding='latin1')
+df_healthcare = pd.read_csv(folder_path / "dirty_healthcare_dataset.csv", encoding='latin1')
 df_healthcare.head()
 
 df_healthcare.columns
@@ -894,7 +894,7 @@ def clean_diagnosis_code(df: pd.DataFrame, ref_df: pd.DataFrame, code_col="diagn
 
 """### The diagnosis reference"""
 
-df_diagnosis_reference = pd.read_csv("dataset/diagnosis_reference.csv")
+df_diagnosis_reference = pd.read_csv(folder_path / "diagnosis_reference.csv")
 df_diagnosis_reference.head()
 
 df_diagnosis_reference.info()
@@ -1027,7 +1027,7 @@ Out of 18,314 records, 16,550 (≈90%) of entries now reflect valid, standardize
 df_hc_cleaning.procedure_code.unique()
 
 # Procedure reference df
-df_procedure_reference = pd.read_csv("dataset/procedure_reference.csv")
+df_procedure_reference = pd.read_csv(folder_path / "procedure_reference.csv")
 df_procedure_reference.head()
 
 def clean_procedure_code(df: pd.DataFrame,
